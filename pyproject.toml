@@ -1,0 +1,20 @@
+[project]
+name = "pmtoolbox"
+version = "0.2.2"
+description = ""
+authors = [
+    {name = "DJ Stomp",email = "85457381+DJStompZone@users.noreply.github.com"}
+]
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
+
+
+[tool.poetry.scripts]
+pmtoolbox = "pmtoolbox.__main__:main"
